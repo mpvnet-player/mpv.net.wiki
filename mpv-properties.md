@@ -821,5 +821,5 @@ mpv --list-properties
 - ass-scale-with-window
 - sub-ass-style-override
 - sub-paths
--
--Total: 821 properties-
+
+Total: 821 properties-
