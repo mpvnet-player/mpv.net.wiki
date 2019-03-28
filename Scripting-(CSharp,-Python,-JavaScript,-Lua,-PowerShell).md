@@ -31,9 +31,15 @@ class Script
 
 import math
 
+
 def seek():
-    mp.commandv('show-text',
-        format(mp.get_property_number("time-pos")) + " / " + format(mp.get_property_number("duration")))
+    pos = mp.get_property_number("time-pos")
+    dur = mp.get_property_number("duration")
+
+    if pos > dur:
+        pos = dur
+
+    mp.commandv('show-text', format(pos) + " / " + format(dur))
 
 def format(f):
     sec = round(f)
