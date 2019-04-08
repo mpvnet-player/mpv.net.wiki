@@ -58,6 +58,8 @@ def add_zero(val):
 
 mp.register_event("seek", seek) # or use: mp.Seek += seek
 ```
+### JavaScript
+
 ```JavaScript
 // when seeking displays position and
 // duration like so: 70:00 / 80:00
