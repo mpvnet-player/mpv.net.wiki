@@ -2,7 +2,7 @@ Here is a list of scripts that users of mpv(.net) have published, adding functio
 
 ### C#
 
-```
+```C#
 using mpvnet;
 
 class Script
