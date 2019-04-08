@@ -23,7 +23,9 @@ class Script
 
 ### Python
 
-```
+The following script is used by mpv.net to display the position and duration while seeking. It is located in mpv.net's install directory.
+
+```Python
 # when seeking displays position and
 # duration like so: 70:00 / 80:00
 # which is different from mpv which
