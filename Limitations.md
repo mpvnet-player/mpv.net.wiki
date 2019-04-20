@@ -22,4 +22,4 @@ Some features have default values in mpv.net or are hard coded.
 
 The input editor supports no characters that use 'alt gr', such characters require editing input.conf manually.
 
-If you think that mpv.net misses and important feature consider making a feature request.
+If you think that mpv.net misses important features consider making a [feature request](https://github.com/stax76/mpv.net/issues).
