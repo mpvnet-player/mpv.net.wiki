@@ -39,7 +39,7 @@ class Script
     public Script()
     {
         MainForm = mpvnet.MainForm.Instance;
-        MainForm.Instance.ContextMenu.Opening += ContextMenu_Opening;
+        MainForm.ContextMenu.Opening += ContextMenu_Opening;
     }
 
     void ContextMenu_Opening(object sender, CancelEventArgs e)
