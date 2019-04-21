@@ -44,6 +44,8 @@ class Script
 
     private void ContextMenu_Opening(object sender, CancelEventArgs e)
     {
+        // please note that you have to edit the input.conf
+        // file and add an 'Edition' menu item there
         MenuItem menuItem = MainForm.FindMenuItem("Edition");
         if (menuItem == null) return;
         menuItem.DropDownItems.Clear();
