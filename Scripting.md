@@ -42,7 +42,7 @@ class Script
         MainForm.Instance.ContextMenu.Opening += ContextMenu_Opening;
     }
 
-    private void ContextMenu_Opening(object sender, CancelEventArgs e)
+    void ContextMenu_Opening(object sender, CancelEventArgs e)
     {
         // please note that you have to edit the input.conf
         // file and add an 'Edition' menu item there
