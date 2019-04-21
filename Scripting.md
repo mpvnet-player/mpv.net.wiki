@@ -7,6 +7,7 @@ mpv supports only Lua and JavaScript, mpv.net supports additionally Python, C# a
 ### C#
 
 ```C#
+// this script draws text on the screen when the fullscreen property changes
 using mpvnet;
 
 class Script
@@ -26,6 +27,7 @@ class Script
 ```
 
 ```C#
+// the following script shows how to add track info dynamically to the context menu
 using mpvnet;
 using System.ComponentModel;
 using System.Linq;
@@ -136,4 +138,4 @@ mp.register_event("seek", on_seek);
 $position = [mp]::get_property_number("time-pos");
 [mp]::commandv("show-text", $position.ToString() + " seconds")
 ```
-Please note that PowerShell don't allow assigning to events and mpv.net uses as workaround a matching script filename, a list of available events can be found in the mpv manual or in the file mp.cs in the mpv.net source code.
+Please note that PowerShell is EXTREMELY slow and don't allow assigning to events and mpv.net uses as workaround a matching script filename, a list of available events can be found in the mpv manual or in the file mp.cs in the mpv.net source code.
