@@ -1,4 +1,8 @@
-Here is a list of scripts that users of mpv(.net) have published, adding functionality that is not part of the core mpv(.net) player. Anyone can add their own script by editing this wiki. Scripts are usually placed in C:\Users\user\AppData\Roaming\mpv\scripts
+Here is a list of scripts that users of mpv(.net) have published, adding functionality that is not part of the core mpv(.net) player. Anyone can add their own script by editing this wiki. Scripts are usually placed in:
+
+C:\Users\user\AppData\Roaming\mpv\scripts
+
+mpv supports only Lua and JavaScript, mpv.net supports additionally Python, C# and PowerShell.
 
 ### C#
 
