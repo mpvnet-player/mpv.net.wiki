@@ -21,6 +21,40 @@ class Script
 }
 ```
 
+```
+using mpvnet;
+using System.ComponentModel;
+using System.Linq;
+
+class Script
+{
+    MainForm MainForm;
+
+    public Script()
+    {
+        MainForm = mpvnet.MainForm.Instance;
+        MainForm.Instance.ContextMenu.Opening += ContextMenu_Opening;
+    }
+
+    private void ContextMenu_Opening(object sender, CancelEventArgs e)
+    {
+        string menuItemToFind = "My Custom MenuItem";
+        MenuItem menuItem = MainForm.FindMenuItem(menuItemToFind, MainForm.ContextMenu.Items);
+        if (menuItem == null) return;
+        menuItem.DropDownItems.Clear();
+        MediaTrack[] editionTracks = mp.MediaTracks.Where(track => track.Type == "e").ToArray();
+
+        foreach (MediaTrack track in editionTracks)
+        {
+            MenuItem mi = new MenuItem(track.Text);
+            mi.Action = () => { mp.commandv("set", "edition", track.ID.ToString()); };
+            mi.Checked = MainForm.MpvEdition == track.ID;
+            menuItem.DropDownItems.Add(mi);
+        }
+    }
+}
+```
+
 ### Python
 
 The following script is used by mpv.net to display the position and duration while seeking. It is located in mpv.net's install directory.
