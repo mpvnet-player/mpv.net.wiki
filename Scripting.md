@@ -21,7 +21,7 @@ class Script
 }
 ```
 
-```
+```C#
 using mpvnet;
 using System.ComponentModel;
 using System.Linq;
