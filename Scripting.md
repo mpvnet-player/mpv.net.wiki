@@ -38,11 +38,10 @@ class Script
 
     private void ContextMenu_Opening(object sender, CancelEventArgs e)
     {
-        string menuItemToFind = "My Custom MenuItem";
-        MenuItem menuItem = MainForm.FindMenuItem(menuItemToFind, MainForm.ContextMenu.Items);
+        MenuItem menuItem = MainForm.FindMenuItem("Edition");
         if (menuItem == null) return;
         menuItem.DropDownItems.Clear();
-        MediaTrack[] editionTracks = mp.MediaTracks.Where(track => track.Type == "e").ToArray();
+        var editionTracks = mp.MediaTracks.Where(track => track.Type == "e");
 
         foreach (MediaTrack track in editionTracks)
         {
