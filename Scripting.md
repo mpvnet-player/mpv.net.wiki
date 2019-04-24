@@ -4,7 +4,7 @@ C:\Users\user\AppData\Roaming\mpv\scripts
 
 mpv supports only Lua and JavaScript, mpv.net supports additionally Python, C# and PowerShell.
 
-### C#
+# C#
 
 ```C#
 // this script draws text on the screen when the fullscreen property changes
