@@ -8,8 +8,9 @@ mpv supports only Lua and JavaScript, mpv.net supports additionally Python, C# a
 
 ### Draw text
 
+The following script draws text on the screen when the full screen property changes.
+
 ```C#
-// The following script draws text on the screen when the full screen property changes
 using mpvnet;
 
 class Script
@@ -30,8 +31,9 @@ class Script
 
 ### Update context menu
 
+The following script shows how to add track info dynamically to the context menu.
+
 ```C#
-// the following script shows how to add track info dynamically to the context menu
 using mpvnet;
 using System.ComponentModel;
 using System.Linq;
