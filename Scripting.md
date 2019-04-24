@@ -62,7 +62,7 @@ class Script
 }
 ```
 
-### Python
+# Python
 
 The following script is used by mpv.net to display the position and duration while seeking. It is located in mpv.net's install directory.
 
@@ -99,7 +99,7 @@ def add_zero(val):
 
 mp.register_event("seek", seek) # or use: mp.Seek += seek
 ```
-### JavaScript
+# JavaScript
 
 ```JavaScript
 // when seeking displays position and
@@ -134,7 +134,19 @@ function on_seek(_)
 
 mp.register_event("seek", on_seek);
 ```
-### PowerShell
+
+```JavaScript
+// OSC always on for audio files
+
+function OnPlaybackRestart() {
+    if (mp.get_property_number("dwidth") == undefined) {
+        mp.commandv("script-message", "osc-visibility", "always");
+    }
+}
+
+mp.register_event("playback-restart", OnPlaybackRestart);
+```
+# PowerShell
 
 ```PowerShell
 $position = [mp]::get_property_number("time-pos");
