@@ -113,6 +113,8 @@ mp.register_event("seek", seek) # or use: mp.Seek += seek
 
 ### Display the position and duration while seeking
 
+The following script is used by mpv.net to display the position and duration while seeking.
+
 ```JavaScript
 // when seeking displays position and
 // duration like so: 70:00 / 80:00
