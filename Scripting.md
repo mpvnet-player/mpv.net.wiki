@@ -6,8 +6,10 @@ mpv supports only Lua and JavaScript, mpv.net supports additionally Python, C# a
 
 # C#
 
+### Draw text
+
 ```C#
-// this script draws text on the screen when the fullscreen property changes
+// The following script draws text on the screen when the full screen property changes
 using mpvnet;
 
 class Script
@@ -25,6 +27,8 @@ class Script
     }
 }
 ```
+
+### Update context menu
 
 ```C#
 // the following script shows how to add track info dynamically to the context menu
@@ -64,7 +68,9 @@ class Script
 
 # Python
 
-The following script is used by mpv.net to display the position and duration while seeking. It is located in mpv.net's install directory.
+### Display the position and duration while seeking
+
+The following script is used by mpv.net to display the position and duration while seeking. It is located in mpv.net's startup (install) directory.
 
 ```Python
 # when seeking displays position and
@@ -101,6 +107,8 @@ mp.register_event("seek", seek) # or use: mp.Seek += seek
 ```
 # JavaScript
 
+### Display the position and duration while seeking
+
 ```JavaScript
 // when seeking displays position and
 // duration like so: 70:00 / 80:00
@@ -135,9 +143,9 @@ function on_seek(_)
 mp.register_event("seek", on_seek);
 ```
 
-```JavaScript
-// OSC always on for audio files
+### OSC always on for audio files
 
+```JavaScript
 function OnPlaybackRestart() {
     if (mp.get_property_number("dwidth") == undefined) {
         mp.commandv("script-message", "osc-visibility", "always");
