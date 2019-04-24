@@ -2,7 +2,7 @@ Here is a list of scripts that users of mpv.net have published, adding functiona
 
 Scripts are usually placed in:
 ```
-C:\Users\\<user\>\AppData\Roaming\mpv\scripts
+C:\Users\<user>\AppData\Roaming\mpv\scripts
 ```
 mpv supports Lua and JavaScript and mpv.net supports additionally Python, C# and PowerShell.
 
