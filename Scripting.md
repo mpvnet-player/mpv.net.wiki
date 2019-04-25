@@ -6,6 +6,13 @@ Scripts are usually placed in:
 ```
 C:\Users\<user>\AppData\Roaming\mpv\scripts
 ```
+
+### Links
+
+mpv Lua and JavaScript documentation: <https://mpv.io/manual/master/#lua-scripting>
+
+mpv user scripts: <https://github.com/mpv-player/mpv/wiki/User-Scripts>
+
 # C#
 
 ### Draw text
