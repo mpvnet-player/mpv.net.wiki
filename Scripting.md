@@ -159,13 +159,13 @@ mp.register_event("seek", on_seek);
 ### OSC always on for audio files
 
 ```JavaScript
-function OnPlaybackRestart() {
+function OnFileLoaded() {
     if (mp.get_property_number("dwidth") == undefined) {
         mp.commandv("script-message", "osc-visibility", "always");
     }
 }
 
-mp.register_event("playback-restart", OnPlaybackRestart);
+mp.register_event("file-loaded", OnFileLoaded);
 ```
 # PowerShell
 
