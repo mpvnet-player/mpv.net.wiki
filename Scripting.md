@@ -9,9 +9,6 @@ C:\Users\%username%\AppData\Roaming\mpv\scripts
 ```
 <startup>\portable_config\scripts
 ```
-```
-<startup>\scripts
-```
 ### Links
 
 mpv Lua and JavaScript documentation: <https://mpv.io/manual/master/#lua-scripting>
