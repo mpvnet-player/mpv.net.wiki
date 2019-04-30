@@ -16,6 +16,8 @@ If you don't know where the config folder is read here:
 
 <https://mpv.io/manual/master/#files-on-windows>
 
+The config folder can also be opened with the context menu at: Settings > Open Config Folder
+
 ### Links
 
 mpv Lua and JavaScript documentation: <https://mpv.io/manual/master/#lua-scripting>
