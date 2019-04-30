@@ -8,7 +8,11 @@ Scripts are placed in:
 <config folder>\scripts
 ```
 
-If you don't know where the config folder is read [here](https://github.com/stax76/mpv.net#settings).
+If you don't know where the config folder is read here:
+
+<https://github.com/stax76/mpv.net#settings>
+<https://mpv.io/manual/master/#lua-scripting>
+<https://mpv.io/manual/master/#files-on-windows>
 
 ### Links
 
