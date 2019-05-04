@@ -1,5 +1,3 @@
-# Add-ons
-
 Add-ons are located in the config directory and the filename must end with 'Addon.dll':
 
 ```Text
