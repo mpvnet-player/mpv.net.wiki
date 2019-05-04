@@ -4,7 +4,7 @@ Add-ons are located in the config directory and the filename must end with 'Addo
 C:\Users\%username%\AppData\Roaming\mpv\Addons\ExampleAddon\ExampleAddon.dll
 ```
 
-## Walkthrough creating a simple add-on
+## Walkthrough creating a add-on
 
 - Download and install [Visual Studio Community](https://visualstudio.microsoft.com).
 - Create a new project of type **Class Library .NET Framework** and ensure the project name ends with **Addon**.
