@@ -1,7 +1,7 @@
 Add-ons are located in the config directory and the filename must end with 'Addon.dll':
 
 ```Text
-C:\Users\%username%\AppData\Roaming\mpv\Addons\ExampleAddon\ExampleAddon.dll
+<config directory>\Addons\ExampleAddon\ExampleAddon.dll
 ```
 
 ## Walkthrough creating a add-on
