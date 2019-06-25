@@ -182,8 +182,27 @@ mp.register_event("file-loaded", OnFileLoaded);
 ```
 # PowerShell
 
+PowerShell is very slow and don't allow assigning to events, in order to use events the script filename has to match the event name. A list of available events can be found in the file [mp.cs](https://github.com/stax76/mpv.net/blob/master/mpv.net/mpv/mp.cs).
+
+The following script displays the [current position](https://mpv.io/manual/master/#command-interface-time-pos).
+
 ```PowerShell
 $position = [mp]::get_property_number("time-pos");
 [mp]::commandv("show-text", $position.ToString() + " seconds")
 ```
-Please note that PowerShell is EXTREMELY slow and don't allow assigning to events and mpv.net uses as workaround a matching script filename, a list of available events can be found in the mpv manual or in the file mp.cs in the mpv.net source code.
+
+The following script shows the open file dialog to open a file.
+
+```PowerShell
+$name = "load file without folder"
+if ($args[0] -ne $name) { exit }
+$d = new-object System.Windows.Forms.OpenFileDialog
+
+if ($d.ShowDialog() -ne "OK") {
+    $d.Dispose()
+    exit
+}
+
+[mp]::Load($d.FileNames, $false, $false);
+$d.Dispose()
+```
