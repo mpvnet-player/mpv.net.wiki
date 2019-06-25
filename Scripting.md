@@ -184,14 +184,16 @@ mp.register_event("file-loaded", OnFileLoaded);
 
 PowerShell is very slow and don't allow assigning to events, in order to use events the script filename has to match the event name. A list of available events can be found in the file [mp.cs](https://github.com/stax76/mpv.net/blob/master/mpv.net/mpv/mp.cs).
 
-The following script displays the [current position](https://mpv.io/manual/master/#command-interface-time-pos).
+When saved as Seek.ps1 the following script displays the [current position](https://mpv.io/manual/master/#command-interface-time-pos) every time seeking is performed.
 
 ```PowerShell
 $position = [mp]::get_property_number("time-pos");
 [mp]::commandv("show-text", $position.ToString() + " seconds")
 ```
 
-The following script shows the open file dialog to open a file.
+The script below shows the open file dialog to open a file. When saved as ClientMessage.ps1 the script is hooked up to the ClientMessage event. To call the script via key binding add the following to input.conf:
+
+`<key> script-message "load file without folder"`
 
 ```PowerShell
 $name = "load file without folder"
