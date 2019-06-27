@@ -28,7 +28,7 @@ mpv user scripts: <https://github.com/mpv-player/mpv/wiki/User-Scripts>
 
 # C#
 
-C# scripting is implemented with [CS-Script](https://www.cs-script.net/).
+C# scripting is in mpv.net implemented with [CS-Script](https://www.cs-script.net/).
 
 ### Draw text
 
@@ -94,7 +94,7 @@ class Script
 
 # Python
 
-Python scripting is implemented in mpv.net with [IronPython](https://ironpython.net/) which uses Python 2.7.
+Python scripting is in mpv.net implemented with [IronPython](https://ironpython.net/) which uses Python 2.7.
 
 ### Select the current video in Windows File Explorer
 
