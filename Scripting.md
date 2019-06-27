@@ -92,6 +92,24 @@ class Script
 
 # Python
 
+### Select the current video in Windows File Explorer
+
+```Python
+# this script selects the current video in Windows File Explorer,
+# in input.conf add: <key> script-message "select file in explorer"
+import Msg
+
+from System.Diagnostics import Process
+
+def ClientMessage(args):
+    if args.Length <> 1 or args[0] <> "select file in explorer":
+        return
+    Process.Start("explorer.exe", '/select,"' + mp.get_property_string("path") + '"')
+
+# handles keys defined in input.conf
+mp.ClientMessage += ClientMessage
+```
+
 ### Display the position and duration while seeking
 
 The following script is used by mpv.net to display the position and duration while seeking. It is located in mpv.net's startup (install) directory.
