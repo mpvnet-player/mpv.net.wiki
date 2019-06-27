@@ -101,7 +101,6 @@ Python scripting is in mpv.net implemented with [IronPython](https://ironpython.
 ```Python
 # this script selects the current video in Windows File Explorer,
 # in input.conf add: <key> script-message "select file in explorer"
-
 from System.Diagnostics import Process
 
 def ClientMessage(args):
