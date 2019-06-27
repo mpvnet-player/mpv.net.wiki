@@ -32,15 +32,46 @@ C# scripting is in mpv.net implemented with [CS-Script](https://www.cs-script.ne
 
 File extension: cs
 
-### Draw text
-
-The following script draws text on the screen when the full screen property changes.
+### Adding a key binding
 
 ```C#
+using System.Reflection;
+
 using mpvnet;
 
 class Script
 {
+    // constructor for initialization work
+    public Script()
+    {
+        string content = "ctrl+a script-message my-message-1 my-argument-1";
+        string sectionName = Assembly.GetExecutingAssembly().GetName().Name;
+        mp.commandv("define-section", sectionName, content, "force");
+        mp.commandv("enable-section", sectionName);
+        mp.ClientMessage += ClientMessage;
+    }
+
+    void ClientMessage(string[] args)
+    {
+        switch (args[0])
+        {
+            case "my-message-1":
+                Msg.Show(args[1]);
+                break;
+        }
+    }
+}
+```
+
+### Draw text on the screen when the full screen property changes
+
+```C#
+// Draws text on the screen when the full screen property changes.
+using mpvnet;
+
+class Script
+{
+    // constructor for initialization work
     public Script()
     {
         var fs = mp.get_property_string("fullscreen");
@@ -68,6 +99,7 @@ class Script
 {
     MainForm MainForm;
 
+    // constructor for initialization work
     public Script()
     {
         MainForm = mpvnet.MainForm.Instance;
