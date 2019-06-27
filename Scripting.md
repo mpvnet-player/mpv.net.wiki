@@ -250,7 +250,7 @@ $position = [mp]::get_property_number("time-pos");
 [mp]::commandv("show-text", $position.ToString() + " seconds")
 ```
 
-The script below shows the open file dialog to open a file. When saved as ClientMessage.ps1 the script is hooked up to the ClientMessage event. To call the script via key binding add the following line to input.conf:
+The script below shows the open file dialog to open a file. When saved as ClientMessage.ps1 the script is hooked up to the ClientMessage event.
 
 ```PowerShell
 # in input.conf add: <key> script-message load-without-folder
