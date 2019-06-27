@@ -30,6 +30,8 @@ mpv user scripts: <https://github.com/mpv-player/mpv/wiki/User-Scripts>
 
 C# scripting is in mpv.net implemented with [CS-Script](https://www.cs-script.net/).
 
+File extension: cs
+
 ### Draw text
 
 The following script draws text on the screen when the full screen property changes.
@@ -96,6 +98,8 @@ class Script
 
 Python scripting is in mpv.net implemented with [IronPython](https://ironpython.net/) which uses Python 2.7.
 
+File extension: py
+
 ### Select the current video in Windows File Explorer
 
 ```Python
@@ -150,6 +154,10 @@ def add_zero(val):
 mp.register_event("seek", seek) # or use: mp.Seek += seek
 ```
 # JavaScript
+
+manual: <https://mpv.io/manual/master/#javascript>
+
+File extension: js
 
 ### Display the position and duration while seeking
 
