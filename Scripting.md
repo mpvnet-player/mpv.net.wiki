@@ -99,7 +99,6 @@ Python scripting is implemented in mpv.net with IronPython which uses Python 2.7
 ```Python
 # this script selects the current video in Windows File Explorer,
 # in input.conf add: <key> script-message "select file in explorer"
-import Msg
 
 from System.Diagnostics import Process
 
