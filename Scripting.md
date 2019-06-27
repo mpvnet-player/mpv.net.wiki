@@ -92,6 +92,8 @@ class Script
 
 # Python
 
+Python scripting is implemented in mpv.net with IronPython which uses Python 2.7.
+
 ### Select the current video in Windows File Explorer
 
 ```Python
