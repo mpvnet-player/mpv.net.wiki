@@ -136,15 +136,14 @@ File extension: py
 
 ```Python
 # this script selects the current video in Windows File Explorer,
-# in input.conf add: <key> script-message "select file in explorer"
+# in input.conf add: <key> script-message select-file-in-explorer
 from System.Diagnostics import Process
 
 def ClientMessage(args):
-    if args.Length <> 1 or args[0] <> "select file in explorer":
-        return
-    Process.Start("explorer.exe", '/select,"' + mp.get_property_string("path") + '"')
+    if args[0] == "select-file-in-explorer":
+        Process.Start("explorer.exe", '/select,"' + mp.get_property_string("path") + '"')
 
-# handles keys defined in input.conf
+# assign to ClientMessage event in order to receive messages
 mp.ClientMessage += ClientMessage
 ```
 
@@ -253,11 +252,9 @@ $position = [mp]::get_property_number("time-pos");
 
 The script below shows the open file dialog to open a file. When saved as ClientMessage.ps1 the script is hooked up to the ClientMessage event. To call the script via key binding add the following line to input.conf:
 
-`<key> script-message "load file without folder"`
-
 ```PowerShell
-$name = "load file without folder"
-if ($args[0] -ne $name) { exit }
+# in input.conf add: <key> script-message load-without-folder
+if ($args[0] -ne "load-without-folder") { exit }
 $d = new-object System.Windows.Forms.OpenFileDialog
 
 if ($d.ShowDialog() -ne "OK") {
