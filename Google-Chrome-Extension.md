@@ -38,7 +38,7 @@ class Handler(BaseHTTPServer.BaseHTTPRequestHandler, CompatibilityMixin):
         print(url)
         if url[0] == "play_url":
             url = url[1]
-            pipe = Popen(['mpvnet', url])              
+            Popen(['start', 'mpvnet', url], shell = True)              
             self.respond(200, "playing...")
         else:
             self.respond(400)
