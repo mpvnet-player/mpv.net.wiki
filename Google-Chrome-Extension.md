@@ -10,7 +10,7 @@ To start this HTTP server app at system startup a shortcut in the startup folder
 
 The target command line of the shortcut is:
 
-C:\Windows\pyw.exe <path to script, file extension is py>
+`C:\Windows\pyw.exe <path to script, file extension is py>`
 
 It might be necessary to put the mpvnet folder to the PATH environment variable.
 
