@@ -14,7 +14,9 @@ mpv.net has currently implemented the following window related features:
 
 [ontop](https://mpv.io/manual/master/#options-ontop)
 
-[autofit](https://mpv.io/manual/master/#options-autofit) only single percent numbers are implemented like so: autofit = 70%
+[border](https://mpv.io/manual/master/#options-border)
+
+[autofit](https://mpv.io/manual/master/#options-autofit) (only single percent numbers are implemented like so: autofit = 70%)
 
 Some features have default values in mpv.net or are hard coded.
 
