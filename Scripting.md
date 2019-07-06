@@ -149,8 +149,7 @@ mp.ClientMessage += ClientMessage
 
 ### Display the position and duration while seeking
 
-The following script is part of mpv.net's distribution,
-it is located in the startup folder
+The following script is part of mpv.net's distribution, it's located in the startup folder.
 
 ```Python
 # when seeking displays position and
@@ -229,8 +228,7 @@ mp.register_event("seek", on_seek);
 
 ### OSC always on for audio files
 
-The following script is part of mpv.net's distribution,
-it is located in the startup folder
+The following script is part of mpv.net's distribution, it's located in the startup folder.
 
 ```JavaScript
 // this script sets the OSC to be always on for audio files,
