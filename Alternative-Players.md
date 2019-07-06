@@ -8,7 +8,7 @@ Feel free to modify this wiki page in case something is missing.
 4. MPV
 5. VLC
 
-<https://forum.doom9.org/showthread.php?t=176276>
+[Doom9 Poll 2019](https://forum.doom9.org/showthread.php?t=176276)
 
 ## Extensible video players
 
