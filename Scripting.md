@@ -231,7 +231,8 @@ mp.register_event("seek", on_seek);
 The following script is part of mpv.net's distribution, it's located in the startup folder.
 
 ```JavaScript
-// this script sets the OSC to be always on for audio files,
+// this script sets the OSC to be always on for
+// audio files and auto for non audio files
 function OnFileLoaded() {
     var path = mp.get_property("path");
     var ext = path.split('.').pop();
@@ -243,11 +244,21 @@ function OnFileLoaded() {
         case "opus":
         case "ogg":
         case "flac":
-            mp.commandv("script-message", "osc-visibility", "always");
-            return;
+            if (visibility != "always") {
+                mp.commandv("script-message", "osc-visibility", "always");
+                visibility = "always";
+            }
+            break;
+        default:
+            if (visibility != "auto") {
+                mp.commandv("script-message", "osc-visibility", "auto");
+                visibility = "auto";
+            }
+            break;
     }
 }
 
+var visibility = "auto";
 mp.register_event("file-loaded", OnFileLoaded);
 ```
 # PowerShell
