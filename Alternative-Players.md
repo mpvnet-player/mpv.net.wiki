@@ -1,12 +1,18 @@
-List of scriptable media players, feel free to modify this wiki page in case something is missing.
+Feel free to modify this wiki page in case something is missing.
 
-### Lua
+## The most popular video players
 
-- vlc
-- mpv
-- mpv.net
+1. MPC-HC
+2. MPC-BE
+3. PotPlayer
+4. MPV
+5. VLC
 
-### JavaScript
+<https://forum.doom9.org/showthread.php?t=176276>
+
+## Extensible video players
+
+### JavaScript, the most popular programming language of the world
 
 - mpv
 - mpv.net
@@ -46,3 +52,9 @@ mpc-hc/mpc-be (mpcapi.h)
 ### web interface
 
 mpc-hc/mpc-be (variables.html)
+
+### Lua
+
+- vlc
+- mpv
+- mpv.net
