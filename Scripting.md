@@ -149,7 +149,8 @@ mp.ClientMessage += ClientMessage
 
 ### Display the position and duration while seeking
 
-The following script is used by mpv.net to display the position and duration while seeking. It is located in mpv.net's startup (install) directory.
+The following script is part of mpv.net's distribution,
+it is located in the startup folder
 
 ```Python
 # when seeking displays position and
@@ -192,8 +193,6 @@ File extension: js
 
 ### Display the position and duration while seeking
 
-The following script is used by mpv.net to display the position and duration while seeking.
-
 ```JavaScript
 // when seeking displays position and
 // duration like so: 70:00 / 80:00
@@ -230,10 +229,24 @@ mp.register_event("seek", on_seek);
 
 ### OSC always on for audio files
 
+The following script is part of mpv.net's distribution,
+it is located in the startup folder
+
 ```JavaScript
+// this script sets the OSC to be always on for audio files,
 function OnFileLoaded() {
-    if (mp.get_property_number("dwidth") == undefined) {
-        mp.commandv("script-message", "osc-visibility", "always");
+    var path = mp.get_property("path");
+    var ext = path.split('.').pop();
+
+    switch (ext)
+    {
+        case "mp3":
+        case "m4a":
+        case "opus":
+        case "ogg":
+        case "flac":
+            mp.commandv("script-message", "osc-visibility", "always");
+            return;
     }
 }
 
