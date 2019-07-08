@@ -44,7 +44,7 @@
 * KP_DEC
 * KP_INS
 * KP_ENTER
-* MBTN_LEFT (MB meaning mouse button but probably not working in mpv.net)
+* MBTN_LEFT
 * MBTN_MID
 * MBTN_RIGHT
 * WHEEL_UP (Mouse Wheel)
