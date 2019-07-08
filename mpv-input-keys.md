@@ -1,20 +1,20 @@
 [mpv --input-keylist](https://mpv.io/manual/master/#options-input-keylist)
 
 * SPACE
-* SHARP (meaning: #)
+* SHARP (#)
 * IDEOGRAPHIC_SPACE
 * ENTER
 * TAB
-* BS (meaning: Backspace)
-* DEL (meaning: Delete)
-* INS (meaning: Insert)
+* BS (Backspace)
+* DEL (Delete)
+* INS (Insert)
 * HOME
 * END
-* PGUP (meaning: Page Up)
-* PGDWN (meaning: Page Down)
-* ESC (meaning: Escape)
+* PGUP (Page Up)
+* PGDWN (Page Down)
+* ESC (Escape)
 * PRINT
-* RIGHT (meaning: Right Arrow)
+* RIGHT (Right Arrow)
 * LEFT
 * DOWN
 * UP
@@ -30,7 +30,7 @@
 * F10
 * F11
 * F12
-* KP0 (meaning: Keypad/Numpad)
+* KP0 (Keypad/Numpad)
 * KP1
 * KP2
 * KP3
