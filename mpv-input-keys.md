@@ -46,10 +46,10 @@
 * KP_DEC
 * KP_INS
 * KP_ENTER
-* MBTN_LEFT
-* MBTN_MID
-* MBTN_RIGHT
-* WHEEL_UP (Mouse Wheel)
+* MBTN_LEFT (left mouse button)
+* MBTN_MID (mouse wheel button)
+* MBTN_RIGHT (right mouse button)
+* WHEEL_UP (mouse wheel)
 * WHEEL_DOWN
 * WHEEL_LEFT
 * WHEEL_RIGHT
@@ -66,7 +66,7 @@
 * MBTN17
 * MBTN18
 * MBTN19
-* MBTN_LEFT_DBL
+* MBTN_LEFT_DBL (left mouse button double-click)
 * MBTN_MID_DBL
 * MBTN_RIGHT_DBL
 * AR_PLAY
