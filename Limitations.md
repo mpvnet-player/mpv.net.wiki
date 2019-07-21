@@ -16,9 +16,11 @@ mpv.net has currently implemented the following window related features:
 
 [border](https://mpv.io/manual/master/#options-border)
 
-[autofit](https://mpv.io/manual/master/#options-autofit) (only single percent numbers are implemented like so: autofit = 70%)
+[autofit](https://mpv.io/manual/master/#options-autofit) (only partly implemented)
 
-Some features have default values in mpv.net or are hard coded.
+[autofit-smaller](https://mpv.io/manual/master/#options-autofit-smaller) (only partly implemented)
+
+[autofit-larger](https://mpv.io/manual/master/#options-autofit-larger) (only partly implemented)
 
 ### Input editor
 
