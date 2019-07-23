@@ -24,8 +24,7 @@ Feel free to modify this wiki page in case something is missing.
 
 ### JavaScript, the most popular programming language of the world
 
-- mpv
-- mpv.net
+mpv, mpv.net
 
 ### AngelScript
 
