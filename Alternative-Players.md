@@ -46,7 +46,7 @@ mpv.net
 
 mpv.net
 
-### CS-Script (C#)
+### CS-Script (C# Scripting)
 
 mpv.net
 
