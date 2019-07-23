@@ -30,7 +30,7 @@ mpv, mpv.net
 
 PotPlayer
 
-### COM Automation
+### OLE Automation
 
 JRiver
 
