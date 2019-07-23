@@ -56,14 +56,12 @@ mpv.net
 
 ### Win32 SendMessage
 
-mpc-hc/mpc-be (mpcapi.h)
+mpc-hc, mpc-be (mpcapi.h)
 
 ### web interface
 
-mpc-hc/mpc-be (variables.html)
+mpc-hc, mpc-be (variables.html)
 
 ### Lua
 
-- vlc
-- mpv
-- mpv.net
+vlc, mpv, mpv.net
