@@ -38,7 +38,7 @@ JRiver
 
 mpv.net
 
-### dotnet add-ons (C#/VB.NET/F#)
+### .NET Extensions (C#, VB.NET, F#)
 
 mpv.net
 
