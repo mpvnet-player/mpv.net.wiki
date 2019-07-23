@@ -36,10 +36,6 @@ JRiver
 
 ### C Python
 
-Kodi
-
-### IronPython
-
 mpv.net
 
 ### dotnet add-ons (C#/VB.NET/F#)
