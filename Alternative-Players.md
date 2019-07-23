@@ -20,7 +20,7 @@ alternativeto.net:
 
 [Support mpv.net with a like](https://alternativeto.net/software/mpv-net/)
 
-## Extensible video players
+## Extendable video players
 
 ### JavaScript, the most popular programming language of the world
 
