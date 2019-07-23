@@ -43,7 +43,7 @@ Kodi
 
 mpv.net
 
-### dotnet add-ons
+### dotnet add-ons (C#/VB.NET/F#)
 
 mpv.net
 
