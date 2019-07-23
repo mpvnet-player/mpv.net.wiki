@@ -10,7 +10,7 @@ Feel free to modify this wiki page in case something is missing.
 4. MPV (8 votes) 🙂
 5. VLC (2 votes)
 
-alternativeto.net:
+[alternativeto.net:](https://alternativeto.net/software/mpv-net/)
 
 1. VLC (6200 likes)
 2. MPC/MPC-HC (1800 likes)
