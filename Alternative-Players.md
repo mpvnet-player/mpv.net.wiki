@@ -4,11 +4,11 @@ Feel free to modify this wiki page in case something is missing.
 
 [Doom9 Poll 2019:](https://forum.doom9.org/showthread.php?t=176276)
 
-1. MPC-HC
-2. MPC-BE
-3. PotPlayer
-4. MPV
-5. VLC
+1. MPC-HC (43 votes)
+2. MPC-BE (30 votes)
+3. PotPlayer (10 votes)
+4. MPV (8 votes) 🙂
+5. VLC (2 votes)
 
 alternativeto.net:
 
@@ -17,6 +17,8 @@ alternativeto.net:
 3. PotPlayer/KMPlayer (1000 likes)
 4. SMPlayer (400 likes)
 5. mpv (300 likes) 🙂
+
+[Support mpv.net with a like](https://alternativeto.net/software/mpv-net/)
 
 ## Extensible video players
 
