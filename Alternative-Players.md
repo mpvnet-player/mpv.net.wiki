@@ -18,7 +18,7 @@ Feel free to modify this wiki page in case something is missing.
 4. SMPlayer (400 likes)
 5. mpv (300 likes) 🙂
 
-[Support mpv.net with a like](https://alternativeto.net/software/mpv-net/)
+[Support mpv.net with a like!](https://alternativeto.net/software/mpv-net/)
 
 ## Extendable video players
 
