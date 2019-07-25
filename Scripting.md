@@ -261,6 +261,27 @@ function OnFileLoaded() {
 var visibility = "auto";
 mp.register_event("file-loaded", OnFileLoaded);
 ```
+
+### Show playlist
+
+The following script is part of mpv.net's distribution, it's located in startup\scripts.
+
+```JavaScript
+// this script shows the playlist
+function showPlaylist() {
+    mp.set_property_number("osd-font-size", 40);
+    mp.command("show-text ${playlist} 5000");
+    setTimeout(resetScale, 6000);
+}
+
+function resetScale() {
+    mp.set_property_number("osd-font-size", size);
+}
+
+var size = mp.get_property_number("osd-font-size");
+mp.add_key_binding(null, "show-playlist", showPlaylist);
+```
+
 # PowerShell
 
 PowerShell is very slow and don't allow assigning to events, in order to use events the script filename has to match the event name. A list of available events can be found in the file [mp.cs](https://github.com/stax76/mpv.net/blob/master/mpv.net/mpv/mp.cs).
