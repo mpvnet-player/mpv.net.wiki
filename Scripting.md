@@ -1,6 +1,4 @@
-Here is a list of scripts that users of mpv.net have published, adding functionality that is not part of the core mpv.net player.
-
-mpv.net supports Lua, JavaScript, Python, C# and PowerShell.
+Here is a list of example scripts written in C#, Python, JavaScript and PowerShell.
 
 Scripts are placed in:
 
