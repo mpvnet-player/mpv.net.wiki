@@ -328,7 +328,7 @@ PowerShell is slow and don't allow assigning to events, in order to use events t
 
 ## Display position when seeking
 ```PowerShell
-# When saved as Seek.ps1 the script displays the [current position](https://mpv.io/manual/master/#command-interface-time-pos) every time seeking is performed.
+# When saved as Seek.ps1 the script displays the position every time seeking is performed.
 
 $position = [mp]::get_property_number("time-pos");
 [mp]::commandv("show-text", $position.ToString() + " seconds")
