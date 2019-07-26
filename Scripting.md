@@ -33,7 +33,6 @@ C# scripting is in mpv.net implemented with [CS-Script](https://www.cs-script.ne
 File extension: cs
 
 ### Adding a key binding
-
 ```C#
 using System.Reflection;
 
@@ -62,11 +61,10 @@ class Script
     }
 }
 ```
-
-### Draw text on the screen when the full screen property changes
-
+### Draw text on the screen
 ```C#
 // Draws text on the screen when the full screen property changes.
+
 using mpvnet;
 
 class Script
@@ -85,12 +83,10 @@ class Script
     }
 }
 ```
-
 ### Update context menu
-
-The following script shows how to add track info dynamically to the context menu.
-
 ```C#
+// shows how to add track info dynamically to the context menu.
+
 using mpvnet;
 using System.ComponentModel;
 using System.Linq;
@@ -170,7 +166,6 @@ class Script
     }
 }
 ```
-
 # Python
 
 Python scripting is in mpv.net implemented with [IronPython](https://ironpython.net/) which uses Python 2.7.
@@ -178,10 +173,10 @@ Python scripting is in mpv.net implemented with [IronPython](https://ironpython.
 File extension: py
 
 ### Select the current video in Windows File Explorer
-
 ```Python
 # this script selects the current video in Windows File Explorer,
 # in input.conf add: <key> script-message select-file-in-explorer
+
 from System.Diagnostics import Process
 
 def ClientMessage(args):
@@ -191,11 +186,7 @@ def ClientMessage(args):
 # assign to ClientMessage event in order to receive messages
 mp.ClientMessage += ClientMessage
 ```
-
 ### Display the position and duration while seeking
-
-The following script is part of mpv.net's distribution, it's located in startup\scripts.
-
 ```Python
 # when seeking displays position and
 # duration like so: 70:00 / 80:00
@@ -236,7 +227,6 @@ manual: <https://mpv.io/manual/master/#javascript>
 File extension: js
 
 ### Display the position and duration while seeking
-
 ```JavaScript
 // when seeking displays position and
 // duration like so: 70:00 / 80:00
@@ -270,14 +260,10 @@ function on_seek(_)
 
 mp.register_event("seek", on_seek);
 ```
-
 ### OSC always on for audio files
-
-The following script is part of mpv.net's distribution, it's located in startup\scripts.
-
 ```JavaScript
-// this script sets the OSC to be always on for
-// audio files and auto for non audio files
+// this script sets the OSC to be always on for audio files and auto for non audio files
+
 function OnFileLoaded() {
     var path = mp.get_property("path");
     var ext = path.split('.').pop();
@@ -306,13 +292,13 @@ function OnFileLoaded() {
 var visibility = "auto";
 mp.register_event("file-loaded", OnFileLoaded);
 ```
-
 ### Show playlist
 
 The following script is part of mpv.net's distribution, it's located in startup\scripts.
 
 ```JavaScript
 // this script shows the playlist
+
 function showPlaylist() {
     // set font size
     mp.set_property_number("osd-font-size", 40);
@@ -338,19 +324,22 @@ mp.add_key_binding(null, "show-playlist", showPlaylist);
 
 # PowerShell
 
-PowerShell is very slow and don't allow assigning to events, in order to use events the script filename has to match the event name. A list of available events can be found in the file [mp.cs](https://github.com/stax76/mpv.net/blob/master/mpv.net/mpv/mp.cs).
+PowerShell is slow and don't allow assigning to events, in order to use events the script filename has to match the event name. A list of available events can be found in the file [mp.cs](https://github.com/stax76/mpv.net/blob/master/mpv.net/mpv/mp.cs).
 
-When saved as Seek.ps1 the following script displays the [current position](https://mpv.io/manual/master/#command-interface-time-pos) every time seeking is performed.
-
+## Display position when seeking
 ```PowerShell
+# When saved as Seek.ps1 the script displays the [current position](https://mpv.io/manual/master/#command-interface-time-pos) every time seeking is performed.
+
 $position = [mp]::get_property_number("time-pos");
 [mp]::commandv("show-text", $position.ToString() + " seconds")
 ```
-
-The script below shows the open file dialog to open a file. When saved as ClientMessage.ps1 the script is hooked up to the ClientMessage event.
-
+### Respond to key input and show open file dialog
 ```PowerShell
-# in input.conf add: <key> script-message load-without-folder
+# Shows the open file dialog to open a file.
+
+# When saved as ClientMessage.ps1 the script is hooked up to the ClientMessage event.
+# In input.conf add: <key> script-message load-without-folder
+
 if ($args[0] -ne "load-without-folder") { exit }
 $d = new-object System.Windows.Forms.OpenFileDialog
 
