@@ -1,4 +1,4 @@
-## The most popular media players
+## Popular Media Players
 
 [Doom9 Poll 2019:](https://forum.doom9.org/showthread.php?t=176276)
 
