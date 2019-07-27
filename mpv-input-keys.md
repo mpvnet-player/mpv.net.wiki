@@ -18,52 +18,22 @@
 * LEFT
 * DOWN
 * UP
-* F1
-* F2
-* F3
-* F4
-* F5
-* F6
-* F7
-* F8
-* F9
-* F10
-* F11
-* F12
-* KP0 (Keypad/Numpad)
-* KP1
-* KP2
-* KP3
-* KP4
-* KP5
-* KP6
-* KP7
-* KP8
-* KP9
+* F1 to F12
+* KP0 to KP9 (Keypad/Numpad)
 * KP_DEL
 * KP_DEC
 * KP_INS
 * KP_ENTER
-* MBTN_LEFT (left mouse button)
-* MBTN_MID (mouse wheel button)
-* MBTN_RIGHT (right mouse button)
 * WHEEL_UP (mouse wheel)
 * WHEEL_DOWN
 * WHEEL_LEFT
 * WHEEL_RIGHT
+* MBTN_LEFT (left mouse button)
+* MBTN_MID (mouse wheel button)
+* MBTN_RIGHT (right mouse button)
 * MBTN_BACK
 * MBTN_FORWARD
-* MBTN9
-* MBTN10
-* MBTN11
-* MBTN12
-* MBTN13
-* MBTN14
-* MBTN15
-* MBTN16
-* MBTN17
-* MBTN18
-* MBTN19
+* MBTN9 to MBTN19
 * MBTN_LEFT_DBL (left mouse button double-click)
 * MBTN_MID_DBL
 * MBTN_RIGHT_DBL
@@ -108,26 +78,7 @@
 * XF86_STOP
 * XF86_PREV
 * XF86_NEXT
-* MOUSE_BTN0
-* MOUSE_BTN1
-* MOUSE_BTN2
-* MOUSE_BTN3
-* MOUSE_BTN4
-* MOUSE_BTN5
-* MOUSE_BTN6
-* MOUSE_BTN7
-* MOUSE_BTN8
-* MOUSE_BTN9
-* MOUSE_BTN10
-* MOUSE_BTN11
-* MOUSE_BTN12
-* MOUSE_BTN13
-* MOUSE_BTN14
-* MOUSE_BTN15
-* MOUSE_BTN16
-* MOUSE_BTN17
-* MOUSE_BTN18
-* MOUSE_BTN19
+* MOUSE_BTN0 to MOUSE_BTN19
 * MOUSE_BTN0_DBL
 * MOUSE_BTN1_DBL
 * MOUSE_BTN2_DBL
