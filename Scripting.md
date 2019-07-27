@@ -19,7 +19,7 @@ mpv user scripts: <https://github.com/mpv-player/mpv/wiki/User-Scripts>
 
 C# scripting is in mpv.net implemented with [CS-Script](https://www.cs-script.net/).
 
-Script code can be written within a C# [extension](Extensions), that way full code completion and debugger support is available. Once the code was written and debugged, the code can be moved from the extension to a standalone script.
+Script code can be written within a C# [extension](Extensions), that way full code completion and debugger support is available. Once the code was developed and debugged, the code can be moved from the extension to a standalone script.
 
 File extension: cs
 
