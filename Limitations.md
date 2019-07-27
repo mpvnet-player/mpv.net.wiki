@@ -22,10 +22,6 @@ mpv.net has currently implemented the following window related features:
 
 [autofit-larger](https://mpv.io/manual/master/#options-autofit-larger) (only partly implemented)
 
-### Input editor
-
-The input editor supports no characters that use 'alt gr', such characters require editing input.conf manually.
-
 ### Terminal
 
 When mpv.net is started from a terminal (use PowerShell!) it will output status and debug messages. Input keys are not handled by the terminal. mpv.net implements a command line parser that supports setting mpv and mpv.net properties, other mpv switches are not supported.
