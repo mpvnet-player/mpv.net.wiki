@@ -20,13 +20,13 @@
 
 ## Extendable Desktop Players
 
-|               | C# Scripting | C#/VB.NET/F# Extensions | JavaScript | PowerShell | Lua | Win32 | Web | AngelScript |
-|---------------|:------------:|:-----------------------:|:----------:|:----------:|:---:|:-----:|:---:|:-----------:|
-| mpv.net       |       X      |            x            |      x     |      x     |  x  |       |     |             |
-| mpv           |              |                         |      x     |            |  x  |       |     |             |
-| PotPlayer     |              |                         |            |            |     |       |     |      x      |
-| MPC-BE MPC-HC |              |                         |            |            |     |   x   |  x  |             |
-| VLC           |              |                         |            |            |  x  |       |     |             |
+|               | C# Scripting | C#/VB.NET Extensions | JavaScript | PowerShell | Lua | Win32 | Web | AngelScript |
+|---------------|:------------:|:--------------------:|:----------:|:----------:|:---:|:-----:|:---:|:-----------:|
+| mpv.net       |       X      |            x         |      x     |      x     |  x  |       |     |             |
+| mpv           |              |                      |      x     |            |  x  |       |     |             |
+| PotPlayer     |              |                      |            |            |     |       |     |      x      |
+| MPC-BE MPC-HC |              |                      |            |            |     |   x   |  x  |             |
+| VLC           |              |                      |            |            |  x  |       |     |             |
 
 ### JavaScript
 
