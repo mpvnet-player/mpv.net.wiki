@@ -1,3 +1,5 @@
+# Alernative media players (Windows)
+
 ## The most popular media players
 
 [Doom9 Poll 2019:](https://forum.doom9.org/showthread.php?t=176276)
@@ -17,6 +19,12 @@
 5. mpv (300 likes) 🙂
 
 [Support mpv.net with a like!](https://alternativeto.net/software/mpv-net/)
+
+## Audio Player
+
+1. MusicBee
+2. MediaMonkey
+3. foobar2000
 
 ## Extendable Media Players
 
