@@ -1,5 +1,3 @@
-[mpvnet --input-test](https://mpv.io/manual/master/#options-input-test)
-
 [mpv --input-keylist](https://mpv.io/manual/master/#options-input-keylist)
 
 * SPACE
