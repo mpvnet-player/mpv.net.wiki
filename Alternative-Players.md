@@ -1,4 +1,4 @@
-## The most popular video players
+## The most popular media players
 
 [Doom9 Poll 2019:](https://forum.doom9.org/showthread.php?t=176276)
 
@@ -18,7 +18,7 @@
 
 [Support mpv.net with a like!](https://alternativeto.net/software/mpv-net/)
 
-## Extendable Desktop Players
+## Extendable Media Players
 
 |               | C# Scripting | C#/VB.NET Extensions | JavaScript | PowerShell | Lua | Win32 | Web | AngelScript |
 |---------------|:------------:|:--------------------:|:----------:|:----------:|:---:|:-----:|:---:|:-----------:|
