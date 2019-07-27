@@ -30,10 +30,6 @@ mpv, mpv.net
 
 PotPlayer
 
-### OLE Automation
-
-JRiver
-
 ### IronPython
 
 mpv.net
