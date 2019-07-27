@@ -19,6 +19,8 @@ mpv user scripts: <https://github.com/mpv-player/mpv/wiki/User-Scripts>
 
 C# scripting is in mpv.net implemented with [CS-Script](https://www.cs-script.net/).
 
+Script code can be written within a C# [extension](Extensions), that way full code completion and debugger support is available. Once the code was written and debugged, the code can be moved from the extension to a standalone script.
+
 File extension: cs
 
 ### Adding a key binding
@@ -210,6 +212,8 @@ def add_zero(val):
 mp.register_event("seek", seek) # or use: mp.Seek += seek
 ```
 # JavaScript
+
+JavaScript and Lua scripting is provided by libmpv, there is no debugger available. mpv.net can be started from a PowerShell terminal, script errors and debug print messages will be printed in the terminal.
 
 manual: <https://mpv.io/manual/master/#javascript>
 
