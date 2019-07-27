@@ -1,4 +1,4 @@
-mpv.net was designed to work and look like mpv but because of technical reasons there are limitations.
+mpv.net was designed to work and look like mpv but because of technical reasons there are a few small limitations.
 
 ### Window implementation
 
