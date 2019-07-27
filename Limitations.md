@@ -26,4 +26,14 @@ mpv.net has currently implemented the following window related features:
 
 The input editor supports no characters that use 'alt gr', such characters require editing input.conf manually.
 
-If you think that mpv.net misses important features consider making a [feature request](https://github.com/stax76/mpv.net/issues).
+### Terminal
+
+When mpv.net is started from a PowerShell terminal, input keys are not handled by the terminal.
+
+Info switches are not support, the info can be found by using mpv or the wiki:
+
+[--input-cmdlist](https://github.com/stax76/mpv.net/wiki/mpv-input-commands)
+[--input-keylist](https://github.com/stax76/mpv.net/wiki/mpv-input-keys)
+[--list-options](https://github.com/stax76/mpv.net/wiki/mpv-options)
+[--list-properties](https://github.com/stax76/mpv.net/wiki/mpv-properties)
+[--list-protocols](https://github.com/stax76/mpv.net/wiki/mpv-protocols)
