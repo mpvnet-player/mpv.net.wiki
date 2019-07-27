@@ -28,9 +28,9 @@ The input editor supports no characters that use 'alt gr', such characters requi
 
 ### Terminal
 
-When mpv.net is started from a PowerShell terminal, input keys are not handled by the terminal.
+When mpv.net is started from a terminal (use PowerShell!) it will output status and debug messages. Input keys are not handled by the terminal. mpv.net implements a command line parser that supports setting properties, other mpv switches are not supported.
 
-Info switches are not support, the info can be found by using mpv or the wiki:
+Following info switches have a wiki page:
 
 - [--input-cmdlist](https://github.com/stax76/mpv.net/wiki/mpv-input-commands)
 - [--input-keylist](https://github.com/stax76/mpv.net/wiki/mpv-input-keys)
