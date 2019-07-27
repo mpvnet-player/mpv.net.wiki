@@ -1,5 +1,3 @@
-Feel free to modify this wiki page in case something is missing.
-
 ## The most popular video players
 
 [Doom9 Poll 2019:](https://forum.doom9.org/showthread.php?t=176276)
@@ -20,9 +18,17 @@ Feel free to modify this wiki page in case something is missing.
 
 [Support mpv.net with a like!](https://alternativeto.net/software/mpv-net/)
 
-## Extendable video players
+## Extendable Desktop Players
 
-### JavaScript, the most popular programming language of the world
+|               | C# Scripting | C#/VB.NET/F# Extensions | JavaScript | PowerShell | Lua | Win32 | Web | AngelScript |
+|---------------|:------------:|:-----------------------:|:----------:|:----------:|:---:|:-----:|:---:|:-----------:|
+| mpv.net       |       X      |            x            |      x     |      x     |  x  |       |     |             |
+| mpv           |              |                         |      x     |            |  x  |       |     |             |
+| PotPlayer     |              |                         |            |            |     |       |     |      x      |
+| MPC-BE MPC-HC |              |                         |            |            |     |   x   |  x  |             |
+| VLC           |              |                         |            |            |  x  |       |     |             |
+
+### JavaScript
 
 mpv, mpv.net
 
