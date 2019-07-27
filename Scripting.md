@@ -15,9 +15,15 @@ mpv Lua and JavaScript documentation: <https://mpv.io/manual/master/#lua-scripti
 
 mpv user scripts: <https://github.com/mpv-player/mpv/wiki/User-Scripts>
 
+### Performance
+
+Because of performance optimization, only JavaScript and Lua scripts are initialized before media files are loaded, all other script and extension engines are loaded afterwards.
+
+PowerShell is generally slow so it must be used carefully.
+
 # C#
 
-C# scripting is in mpv.net implemented with [CS-Script](https://www.cs-script.net/).
+C# scripting is in mpv.net implemented with a C# extension and [CS-Script](https://www.cs-script.net/).
 
 Script code can be written within a C# [extension](Extensions), that way full code completion and debugger support is available. Once the code was developed and debugged, the code can be moved from the extension to a standalone script.
 
