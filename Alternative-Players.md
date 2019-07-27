@@ -5,7 +5,7 @@
 1. MPC-HC (43 votes)
 2. MPC-BE (30 votes)
 3. PotPlayer (10 votes)
-4. mpv (8 votes) 🙂
+4. MPV (8 votes) 🙂
 5. VLC (2 votes)
 
 [alternativeto.net:](https://alternativeto.net/software/mpv-net/)
@@ -14,7 +14,7 @@
 2. MPC/MPC-HC (1800 likes)
 3. PotPlayer/KMPlayer (1000 likes)
 4. SMPlayer (400 likes)
-5. mpv (300 likes) 🙂
+5. MPV (300 likes) 🙂
 
 [Support mpv.net with a like!](https://alternativeto.net/software/mpv-net/)
 
