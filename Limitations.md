@@ -1,8 +1,8 @@
-mpv.net was designed to work and look like mpv but because of technical reasons there are a few small limitations.
+mpv.net was designed to work like mpv but because of technical reasons there are limitations.
 
 ### Window implementation
 
-mpv.net implements an own main window and because of that all window related feature are not available unless mpv.net has an own implementation. Find mpv's window related features here:
+mpv.net implements an own main window and because of that all window related features of mpv are not available unless mpv.net has an own implementation. Find the documentation of mpv's window related features here:
 
 <https://mpv.io/manual/master/#window>
 
@@ -28,7 +28,7 @@ The input editor supports no characters that use 'alt gr', such characters requi
 
 ### Terminal
 
-When mpv.net is started from a terminal (use PowerShell!) it will output status and debug messages. Input keys are not handled by the terminal. mpv.net implements a command line parser that supports setting properties, other mpv switches are not supported.
+When mpv.net is started from a terminal (use PowerShell!) it will output status and debug messages. Input keys are not handled by the terminal. mpv.net implements a command line parser that supports setting mpv and mpv.net properties, other mpv switches are not supported.
 
 Following info switches have a wiki page:
 
