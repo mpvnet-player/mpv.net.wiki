@@ -4,6 +4,10 @@ Extensions are located in the config folder and the filename must end with 'Exte
 <config folder>\Extensions\ExampleExtension\ExampleExtension.dll
 ```
 
+The config folder can be opened with the context menu at:
+
+`Settings > Open Config Folder`
+
 ## Walkthrough creating an extension
 
 - Download and install [Visual Studio Community](https://visualstudio.microsoft.com).
