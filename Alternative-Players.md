@@ -20,7 +20,7 @@
 
 ## Audio Player
 
-1. MusicBee
+1. MusicBee 🙂
 2. MediaMonkey
 3. foobar2000
 
