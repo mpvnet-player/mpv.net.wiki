@@ -32,8 +32,8 @@ When mpv.net is started from a PowerShell terminal, input keys are not handled b
 
 Info switches are not support, the info can be found by using mpv or the wiki:
 
-[--input-cmdlist](https://github.com/stax76/mpv.net/wiki/mpv-input-commands)
-[--input-keylist](https://github.com/stax76/mpv.net/wiki/mpv-input-keys)
-[--list-options](https://github.com/stax76/mpv.net/wiki/mpv-options)
-[--list-properties](https://github.com/stax76/mpv.net/wiki/mpv-properties)
-[--list-protocols](https://github.com/stax76/mpv.net/wiki/mpv-protocols)
+- [--input-cmdlist](https://github.com/stax76/mpv.net/wiki/mpv-input-commands)
+- [--input-keylist](https://github.com/stax76/mpv.net/wiki/mpv-input-keys)
+- [--list-options](https://github.com/stax76/mpv.net/wiki/mpv-options)
+- [--list-properties](https://github.com/stax76/mpv.net/wiki/mpv-properties)
+- [--list-protocols](https://github.com/stax76/mpv.net/wiki/mpv-protocols)
