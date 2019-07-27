@@ -54,7 +54,7 @@ mpv.net
 
 mpc-hc, mpc-be (mpcapi.h)
 
-### web interface
+### Web Interface
 
 mpc-hc, mpc-be (variables.html)
 
