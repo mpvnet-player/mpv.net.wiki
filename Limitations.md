@@ -2,7 +2,7 @@ mpv.net was designed to work like mpv but because of technical reasons there are
 
 ### Video Output
 
-`gpu-api = vulkan` isn't supported
+`gpu-api = vulkan` isn't supported, only d3d11 and opengl work.
 
 ### Window implementation
 
