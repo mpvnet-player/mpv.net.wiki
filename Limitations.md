@@ -24,7 +24,7 @@ mpv.net has currently implemented the following window related features:
 
 ### Terminal
 
-When mpv.net is started from a terminal (use PowerShell!) it will output status and debug messages and accept input keys and commands. mpv.net implements a command line parser that supports setting mpv properties, other mpv switches are not supported.
+When mpv.net is started from a terminal (use PowerShell!) it will output status and debug messages and accept input keys. mpv.net implements a command line parser that supports setting mpv properties.
 
 Following info switches have a wiki page:
 
