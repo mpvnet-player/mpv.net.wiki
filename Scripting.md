@@ -327,18 +327,22 @@ Events can be assigned to by using a script filename that matches the event name
 
 A list of available events can be found in the file [mp.cs](https://github.com/stax76/mpv.net/blob/master/mpv.net/mpv/mp.cs).
 
-To prevent PowerShell output from being printed to an attached console use:
+To prevent PowerShell output from being printed to an attached PowerShell terminal add the following to your PowerShell script:
 
 ```
 $Output.WriteStandard = $False;
 $Output.WriteError = $False;
 ```
 
-mpv.net can be attached to a PowerShell console by running the command:
+mpv.net can be attached to a PowerShell terminal by running the command:
 
 `mpvnet --really-quiet movie.mkv`
 
 really-quiet prevents the default status display from being printed.
+
+To add mpv.net to the Path environment variable use:
+
+Tools > OS Setup > Add mpv.net to Path environment variable
 
 ## Display position when seeking
 ```PowerShell
