@@ -351,7 +351,7 @@ $Output.WriteError = $False;
 $position = [mp]::get_property_number("time-pos");
 [mp]::commandv("show-text", $position.ToString() + " seconds")
 ```
-### Respond to key input and show open file dialog
+## Respond to key input and show open file dialog
 ```PowerShell
 # Shows the open file dialog to open a file.
 
