@@ -327,13 +327,6 @@ File extension: ps1
 
 Events can be assigned to by using a script filename that matches the event name, scripts with filenames that don't match an event name are executed on startup. A list of available events can be found in the file [mp.cs](https://github.com/stax76/mpv.net/blob/master/mpv.net/mpv/mp.cs).
 
-To prevent PowerShell output from being printed to an attached PowerShell terminal add the following to your PowerShell script:
-
-```
-$Output.WriteStandard = $False;
-$Output.WriteError = $False;
-```
-
 mpv.net can be attached to a PowerShell terminal by running the command:
 
 `mpvnet --really-quiet movie.mkv`
@@ -343,6 +336,13 @@ really-quiet prevents the default status display from being printed.
 To add mpv.net to the Path environment variable use:
 
 Tools > OS Setup > Add mpv.net to Path environment variable
+
+To prevent PowerShell output from being printed to an attached PowerShell terminal add the following lines to your PowerShell script:
+
+```
+$Output.WriteStandard = $False;
+$Output.WriteError = $False;
+```
 
 ## Display position when seeking
 ```PowerShell
