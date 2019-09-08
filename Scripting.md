@@ -334,7 +334,9 @@ $Output.WriteError = $False;
 
 mpv.net can be attached to a PowerShell console by running the command:
 
-mpvnet --really-quiet movie.mkv
+`mpvnet --really-quiet movie.mkv`
+
+really-quiet prevents the default status display from being printed.
 
 ## Display position when seeking
 ```PowerShell
