@@ -331,7 +331,7 @@ mpv.net can be attached to a PowerShell terminal by running the command:
 
 `mpvnet --really-quiet movie.mkv`
 
-really-quiet prevents the default status display from being printed.
+really-quiet prevents the default mpv status display like the current playback position from being printed.
 
 To add mpv.net to the Path environment variable use:
 
