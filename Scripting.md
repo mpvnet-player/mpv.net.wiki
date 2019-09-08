@@ -323,7 +323,12 @@ mp.add_key_binding(null, "show-playlist", showPlaylist);
 
 # PowerShell
 
-PowerShell is slow and don't allow assigning to events, in order to use events the script filename has to match the event name. A list of available events can be found in the file [mp.cs](https://github.com/stax76/mpv.net/blob/master/mpv.net/mpv/mp.cs).
+Events can be assigned to by using a script filename that matches the event name. A list of available events can be found in the file [mp.cs](https://github.com/stax76/mpv.net/blob/master/mpv.net/mpv/mp.cs).
+
+To prevent output from being printed to an attached console use:
+
+$Output.WriteStandard = $False;
+$Output.WriteError = $False;
 
 ## Display position when seeking
 ```PowerShell
