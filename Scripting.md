@@ -325,9 +325,7 @@ mp.add_key_binding(null, "show-playlist", showPlaylist);
 
 File extension: ps1
 
-Events can be assigned to by using a script filename that matches the event name, scripts with other filenames are executed on startup. 
-
-A list of available events can be found in the file [mp.cs](https://github.com/stax76/mpv.net/blob/master/mpv.net/mpv/mp.cs).
+Events can be assigned to by using a script filename that matches the event name, scripts with other filenames are executed on startup. A list of available events can be found in the file [mp.cs](https://github.com/stax76/mpv.net/blob/master/mpv.net/mpv/mp.cs).
 
 To prevent PowerShell output from being printed to an attached PowerShell terminal add the following to your PowerShell script:
 
