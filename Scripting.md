@@ -328,7 +328,12 @@ Events can be assigned to by using a script filename that matches the event name
 To prevent output from being printed to an attached console use:
 
 $Output.WriteStandard = $False;
+
 $Output.WriteError = $False;
+
+mpv.net can be attached to a PowerShell console by running the command:
+
+mpvnet --really-quiet movie.mkv
 
 ## Display position when seeking
 ```PowerShell
