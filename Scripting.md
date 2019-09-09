@@ -23,7 +23,7 @@ Because of performance optimization, only JavaScript and Lua scripts are initial
 
 File extension: cs
 
-C# scripting is in mpv.net implemented with a C# extension and [CS-Script](https://www.cs-script.net/).
+C# scripting in mpv.net is implemented with a C# extension and [CS-Script](https://www.cs-script.net/).
 
 Script code can be written within a C# [extension](Extensions), that way full code completion and debugger support is available. Once the code was developed and debugged, the code can be moved from the extension to a standalone script.
 
