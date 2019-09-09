@@ -17,17 +17,15 @@ mpv user scripts: <https://github.com/mpv-player/mpv/wiki/User-Scripts>
 
 ### Performance
 
-Because of performance optimization, only JavaScript and Lua scripts are initialized before media files are loaded, all other script and extension engines are loaded afterwards.
-
-PowerShell is generally slow so it must be used carefully.
+Because of performance optimization, only JavaScript and Lua scripts are initialized before media files are loaded, all other script and extension engines are loaded afterwards, IronPython takes 2-3 seconds for initialization.
 
 # C#
+
+File extension: cs
 
 C# scripting is in mpv.net implemented with a C# extension and [CS-Script](https://www.cs-script.net/).
 
 Script code can be written within a C# [extension](Extensions), that way full code completion and debugger support is available. Once the code was developed and debugged, the code can be moved from the extension to a standalone script.
-
-File extension: cs
 
 ### Adding a key binding
 ```C#
@@ -165,9 +163,13 @@ class Script
 ```
 # Python
 
-Python scripting is in mpv.net implemented with [IronPython](https://ironpython.net/) which uses Python 2.7.
-
 File extension: py
+
+Python scripting in mpv.net is implemented with [IronPython](https://ironpython.net/) 2.7.9, Python 3 is not supported.
+
+IronPython can use both the Python standard library and the .NET class library as shown in the scripts below.
+
+Please note that it takes 2-3 seconds before IronPython is ready to execute a script.
 
 ### Select the current video in Windows File Explorer
 ```Python
