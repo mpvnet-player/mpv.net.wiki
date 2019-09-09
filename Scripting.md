@@ -173,7 +173,8 @@ Please note that it takes 2-3 seconds before IronPython is ready to execute a sc
 
 ### Select the current video in Windows File Explorer
 ```Python
-# this script selects the current video in Windows File Explorer,
+# this script selects the current video in Windows File Explorer
+
 # in input.conf add: <key> script-message select-file-in-explorer
 
 from System.Diagnostics import Process
