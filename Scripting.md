@@ -217,6 +217,24 @@ def add_zero(val):
 
 mp.register_event("seek", seek) # or use: mp.Seek += seek
 ```
+
+### Standard and .NET library
+
+A script that uses both the .NET library and the Python standard library which can be downloaded from the IronPython website:
+
+<https://github.com/IronLanguages/ironpython2/releases/download/ipy-2.7.9/IronPython.StdLib.2.7.9.zip>
+
+```Python
+import sys
+sys.path.append(r'path to the Python standard library')
+import os
+import clr
+clr.AddReference('System.Windows.Forms')
+from System.Windows.Forms import *
+
+MessageBox.Show(os.name)
+```
+
 # JavaScript
 
 JavaScript and Lua scripting is provided by libmpv, there is no debugger available. mpv.net can be started from a PowerShell terminal, script errors and debug print messages will be printed in the terminal.
