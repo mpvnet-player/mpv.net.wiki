@@ -1,5 +1,7 @@
 [mpv --input-cmdlist](https://mpv.io/manual/master/#options-input-cmdlist)
- 
+
+<https://mpv.io/manual/master/#list-of-input-commands>
+
 * ignore
 * seek                 target=Time [flags=Flags] [legacy=Choice]
 * revert-seek          [flags=Flags]
