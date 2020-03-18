@@ -356,7 +356,7 @@ really-quiet prevents the default mpv status display like the current playback p
 
 To add mpv.net to the Path environment variable use:
 
-Tools > OS Setup > Add mpv.net to Path environment variable
+Tools > Setup > Add mpv.net to Path environment variable
 
 To prevent PowerShell output from being printed to an attached PowerShell terminal add the following lines to your PowerShell script:
 
