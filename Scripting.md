@@ -388,7 +388,10 @@ $position = [mp]::get_property_number("time-pos");
 # In input.conf add: <key> script-message load-without-folder
 
 # exit if the script message does not equal 'load-without-folder'
-if ($args[0] -ne "load-without-folder") { exit }
+if ($args[0] -ne "load-without-folder")
+{
+    exit
+}
 
 $dialog = New-Object System.Windows.Forms.OpenFileDialog
 
