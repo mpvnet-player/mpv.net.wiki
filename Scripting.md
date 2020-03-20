@@ -17,7 +17,12 @@ mpv user scripts: <https://github.com/mpv-player/mpv/wiki/User-Scripts>
 
 ### Performance
 
-Because of performance optimization, only JavaScript and Lua scripts are initialized before media files are loaded, all other script and extension engines are loaded afterwards, IronPython takes 2-3 seconds for initialization.
+Only JavaScript and Lua scripts are initialized before media files are loaded, all other script and extension engines are loaded afterwards, IronPython takes 2-3 seconds for initialization.
+
+Supported Languages
+-------------------
+
+- [C#](#c)
 
 # C#
 
