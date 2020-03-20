@@ -9,7 +9,7 @@ Supported Languages
 
 # C#
 
-File Type: cs
+File Type: `cs`
 
 Location: `<config folder>\scripts-cs`
 
@@ -155,7 +155,7 @@ class Script
 ```
 # Python
 
-File Type: py
+File Type: `py`
 
 Location: `<config folder>\scripts-py`
 
@@ -234,7 +234,7 @@ MessageBox.Show(os.name)
 
 # Lua
 
-File Type: lua
+File Type: `lua`
 
 Location: `<config folder>\scripts`
 
@@ -249,7 +249,7 @@ Lua scripts are loaded before the first media file loads.
 
 # JavaScript
 
-File Type: js
+File Type: `js`
 
 Location: `<config folder>\scripts`
 
@@ -359,7 +359,7 @@ mp.add_key_binding(null, "show-playlist", showPlaylist);
 
 # PowerShell
 
-File Type: ps1
+File Type: `ps1`
 
 Location: `<config folder>\scripts-ps`
 
