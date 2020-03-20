@@ -384,24 +384,27 @@ $position = [mp]::get_property_number("time-pos");
 ```PowerShell
 # Shows the open file dialog to open a file.
 
-# When saved as ClientMessage.ps1 the script is hooked up to the ClientMessage event.
 # In input.conf add: <key> script-message load-without-folder
 
-# exit if the script message does not equal 'load-without-folder'
-if ($args[0] -ne "load-without-folder")
-{
-    exit
-}
+$job = Register-ObjectEvent -InputObject ([mpvnet.mp]) -EventName ClientMessage -Action {
+    # exit if message does not equal 'load-without-folder'
+    if ($args.Length -ne 1 -or $args[0] -ne 'load-without-folder')
+    {
+        exit
+    }
 
-$dialog = New-Object System.Windows.Forms.OpenFileDialog
+    $dialog = New-Object Windows.Forms.OpenFileDialog
 
-if ($dialog.ShowDialog() -ne "OK") {
+    if ($dialog.ShowDialog() -ne "OK") {
+        $dialog.Dispose()
+        exit
+    }
+
+    [mp]::Load($dialog.FileNames, $false, $false);
     $dialog.Dispose()
-    exit
 }
 
-[mp]::Load($d.FileNames, $false, $false);
-$d.Dispose()
+$ScriptHost.RedirectEventJobStreams($job)
 ```
 
 ## Show a message box
