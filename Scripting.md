@@ -363,7 +363,7 @@ File Type: `ps1`
 
 Location: `<config folder>\scripts-ps`
 
-A Debbuger might be available but I've not tried it. mpv.net can be started from a PowerShell terminal, script output, errors and debug messages are printed on the terminal.
+mpv.net can be started from a PowerShell terminal, script output, errors and debug messages are printed on the terminal.
 
 ## Display position in window title bar when seeking
 ```PowerShell
