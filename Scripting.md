@@ -9,7 +9,7 @@ Supported Languages
 
 # C#
 
-File Type: cs
+File Type: cs 
 Location: `<config folder>\scripts-cs`
 
 C# scripting in mpv.net is implemented with a C# extension and [CS-Script](https://www.cs-script.net/).
@@ -154,7 +154,7 @@ class Script
 ```
 # Python
 
-File Type: py
+File Type: py 
 Location: `<config folder>\scripts-py`
 
 Python scripting in mpv.net is implemented with [IronPython](https://ironpython.net/) 2.7.9, Python 3 is not supported.
@@ -232,7 +232,7 @@ MessageBox.Show(os.name)
 
 # Lua
 
-File Type: lua
+File Type: lua 
 Location: `<config folder>\scripts`
 
 Lua scripting is provided by libmpv, there is no debugger available. mpv.net can be started from a PowerShell terminal, 
@@ -246,7 +246,7 @@ Lua scripts are loaded before the first media file loads.
 
 # JavaScript
 
-File Type: js
+File Type: js 
 Location: `<config folder>\scripts`
 
 JavaScript scripting is provided by libmpv, there is no debugger available. mpv.net can be started from a PowerShell terminal, script errors and debug messages are printed on the terminal.
@@ -355,7 +355,7 @@ mp.add_key_binding(null, "show-playlist", showPlaylist);
 
 # PowerShell
 
-File Type: ps1
+File Type: ps1 
 Location: `<config folder>\scripts-ps`
 
 A Debbuger might be available but I've not tried it. mpv.net can be started from a PowerShell terminal, script output, errors and debug messages are printed on the terminal.
