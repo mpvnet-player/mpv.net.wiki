@@ -1,36 +1,22 @@
-Here is a list of example scripts written in C#, Python, JavaScript and PowerShell.
-
-Scripts are placed in:
-
-```
-<config folder>\scripts
-```
-The config folder can be opened with the context menu at:
-```
-Settings > Open Config Folder
-```
-### Links
-
-mpv Lua and JavaScript documentation: <https://mpv.io/manual/master/#lua-scripting>
-
-mpv user scripts: <https://github.com/mpv-player/mpv/wiki/User-Scripts>
-
-### Performance
-
-Only JavaScript and Lua scripts are initialized before media files are loaded, all other script and extension engines are loaded afterwards, IronPython takes 2-3 seconds for initialization.
-
 Supported Languages
 -------------------
 
 - [C#](#c)
+- [Python](#python)
+- [Lua](#lua)
+- [JavaScript](#javascript)
+- [PowerShell](#powershell)
 
 # C#
 
-File extension: cs
+File Type: cs
+Location: `<config folder>\scripts-cs`
 
 C# scripting in mpv.net is implemented with a C# extension and [CS-Script](https://www.cs-script.net/).
 
-Script code can be written within a C# [extension](Extensions), that way full code completion and debugger support is available. Once the code was developed and debugged, the code can be moved from the extension to a standalone script.
+Script code can be written within a C# [extension](Extensions), that way full code completion and debugger support is available. Once the code was developed and debugged, the code can be moved from the extension to a lightweight standalone script.
+
+The C# scripting host is like all extensions not initialized before media files are loaded.
 
 ### Adding a key binding
 ```C#
@@ -168,13 +154,14 @@ class Script
 ```
 # Python
 
-File extension: py
+File Type: py
+Location: `<config folder>\scripts-py`
 
 Python scripting in mpv.net is implemented with [IronPython](https://ironpython.net/) 2.7.9, Python 3 is not supported.
 
 IronPython can use both the Python standard library and the .NET class library as shown in the scripts below.
 
-Please note that it takes 2-3 seconds before IronPython is ready to execute a script.
+The IronPython script host has a long startup time of 2-3 seconds. I don't know if there is debugger support.
 
 ### Select the current video in Windows File Explorer
 ```Python
@@ -243,13 +230,32 @@ from System.Windows.Forms import *
 MessageBox.Show(os.name)
 ```
 
+# Lua
+
+File Type: lua
+Location: `<config folder>\scripts`
+
+Lua scripting is provided by libmpv, there is no debugger available. mpv.net can be started from a PowerShell terminal, 
+script errors and debug messages are printed on the terminal.
+
+Lua scripts are loaded before the first media file loads.
+
+[mpv Lua documentation](https://mpv.io/manual/master/#lua-scripting)
+
+[mpv user scripts](https://github.com/mpv-player/mpv/wiki/User-Scripts)
+
 # JavaScript
 
-JavaScript and Lua scripting is provided by libmpv, there is no debugger available. mpv.net can be started from a PowerShell terminal, script errors and debug print messages will be printed in the terminal.
+File Type: js
+Location: `<config folder>\scripts`
 
-manual: <https://mpv.io/manual/master/#javascript>
+JavaScript scripting is provided by libmpv, there is no debugger available. mpv.net can be started from a PowerShell terminal, script errors and debug messages are printed on the terminal.
 
-File extension: js
+JavaScripts are loaded before the first media file loads.
+
+[mpv JavaScript documentation](https://mpv.io/manual/master/#javascript)
+
+[mpv user scripts](https://github.com/mpv-player/mpv/wiki/User-Scripts)
 
 ### Display the position and duration while seeking
 ```JavaScript
@@ -349,31 +355,23 @@ mp.add_key_binding(null, "show-playlist", showPlaylist);
 
 # PowerShell
 
-File extension: ps1
+File Type: ps1
+Location: `<config folder>\scripts-ps`
 
-Events can be assigned to by using a script filename that matches the event name, scripts with filenames that don't match an event name are executed on startup. A list of available events can be found in the file [mp.cs](https://github.com/stax76/mpv.net/blob/master/mpv.net/mpv/mp.cs).
+A Debbuger might be available but I've not tried it. mpv.net can be started from a PowerShell terminal, script output, errors and debug messages are printed on the terminal.
 
-mpv.net can be attached to a PowerShell terminal by running the command:
-
-`mpvnet --really-quiet movie.mkv`
-
-really-quiet prevents the default mpv status display like the current playback position from being printed.
-
-To add mpv.net to the Path environment variable use:
-
-Tools > Setup > Add mpv.net to Path environment variable
-
-To prevent PowerShell output from being printed to an attached PowerShell terminal add the following lines to your PowerShell script:
-
-```
-$Output.WriteStandard = $False;
-$Output.WriteError = $False;
-```
-
-## Display position when seeking
+## Display position in window title bar when seeking
 ```PowerShell
-# When saved as Seek.ps1 the script displays the position every time seeking is performed.
+$job = Register-ObjectEvent -InputObject ([mpvnet.mp]) -EventName Seek -Action {
+    [MainForm]::Instance.Text = [mp]::get_property_number("time-pos")
+}
 
+$ScriptHost.RedirectEventJobStreams($job)
+```
+
+## Display position on OSD when seeking
+
+```PowerShell
 $position = [mp]::get_property_number("time-pos");
 [mp]::commandv("show-text", $position.ToString() + " seconds")
 ```
