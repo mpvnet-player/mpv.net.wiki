@@ -22,6 +22,8 @@ mpv.net has currently implemented the following window related features:
 
 [autofit-larger](https://mpv.io/manual/master/#options-autofit-larger) (only partly implemented)
 
+[window-maximized](https://mpv.io/manual/master/#options-window-maximized)
+
 ### Terminal
 
 When mpv.net is started from a terminal (use PowerShell!) it will output status and debug messages and accept input keys. mpv.net implements a command line parser that supports setting mpv properties.
