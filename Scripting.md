@@ -153,84 +153,6 @@ class Script
     }
 }
 ```
-# Python
-
-File Type: `py`
-
-Location: `<config folder>\scripts-py`
-
-Python scripting in mpv.net is implemented with [IronPython](https://ironpython.net/) 2.7.9, Python 3 is not supported.
-
-IronPython can use both the Python standard library and the .NET class library as shown in the scripts below.
-
-The IronPython script host has a long startup time of 2-3 seconds. I don't know if there is debugger support.
-
-### Select the current video in Windows File Explorer
-```Python
-# this script selects the current video in Windows File Explorer
-
-# in input.conf add: <key> script-message select-file-in-explorer
-
-from System.Diagnostics import Process
-
-def ClientMessage(args):
-    if args[0] == "select-file-in-explorer":
-        Process.Start("explorer.exe", '/select,"' + mp.get_property_string("path") + '"')
-
-# assign to ClientMessage event in order to receive messages
-mp.ClientMessage += ClientMessage
-```
-### Display the position and duration while seeking
-```Python
-# when seeking displays position and
-# duration like so: 70:00 / 80:00
-# which is different from mpv which
-# uses 01:10:00 / 01:20:00
-
-import math
-
-def seek():
-    pos = mp.get_property_number("time-pos")
-    dur = mp.get_property_number("duration")
-
-    if pos > dur:
-        pos = dur
-
-    mp.commandv('show-text', format(pos) + " / " + format(dur))
-
-def format(f):
-    sec = round(f)
-    
-    if sec < 0:
-        sec = 0
-    
-    pos_min_floor = math.floor(sec / 60)
-    sec_rest = sec - pos_min_floor * 60
-    return add_zero(pos_min_floor) + ":" + add_zero(sec_rest)
-
-def add_zero(val):
-    val = round(val)
-    return "" + str(int(val)) if (val > 9) else "0" + str(int(val))
-
-mp.register_event("seek", seek) # or use: mp.Seek += seek
-```
-
-### Standard and .NET library
-
-A script that uses both the .NET library and the Python standard library which can be downloaded from the IronPython website:
-
-<https://github.com/IronLanguages/ironpython2/releases/download/ipy-2.7.9/IronPython.StdLib.2.7.9.zip>
-
-```Python
-import sys
-sys.path.append(r'path to the Python standard library')
-import os
-import clr
-clr.AddReference('System.Windows.Forms')
-from System.Windows.Forms import *
-
-MessageBox.Show(os.name)
-```
 
 # Lua
 
@@ -288,9 +210,13 @@ function format(val)
 
 function on_seek(_)
 {
-    mp.commandv("show-text",
-                format(mp.get_property_number("time-pos")) + " / " +
-                format(mp.get_property_number("duration")));
+    pos = mp.get_property_number("time-pos");
+    dur = mp.get_property_number("duration");
+
+    if (pos > dur)
+        pos = dur;
+
+    mp.commandv("show-text", format(pos) + " / " + format(dur));
 }
 
 mp.register_event("seek", on_seek);
