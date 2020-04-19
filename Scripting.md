@@ -2,7 +2,6 @@ Supported Languages
 -------------------
 
 - [C#](#c)
-- [Python](#python)
 - [Lua](#lua)
 - [JavaScript](#javascript)
 - [PowerShell](#powershell)
