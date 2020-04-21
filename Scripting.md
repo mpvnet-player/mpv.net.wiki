@@ -18,44 +18,6 @@ Script code can be written within a C# [extension](Extensions), that way full co
 
 The C# scripting host is like all extensions not initialized before media files are loaded.
 
-### Update context menu
-```C#
-// shows how to add track info dynamically to the context menu.
-
-using mpvnet;
-using System.ComponentModel;
-using System.Linq;
-
-class Script
-{
-    MainForm MainForm;
-
-    // constructor for initialization work
-    public Script()
-    {
-        MainForm = mpvnet.MainForm.Instance;
-        MainForm.ContextMenu.Opening += ContextMenu_Opening;
-    }
-
-    void ContextMenu_Opening(object sender, CancelEventArgs e)
-    {
-        // please note that you have to edit the input.conf
-        // file and add an 'Edition' menu item there
-        MenuItem menuItem = MainForm.FindMenuItem("Edition");
-        if (menuItem == null) return;
-        menuItem.DropDownItems.Clear();
-        var editionTracks = mp.MediaTracks.Where(track => track.Type == "e");
-
-        foreach (MediaTrack track in editionTracks)
-        {
-            MenuItem mi = new MenuItem(track.Text);
-            mi.Action = () => { mp.commandv("set", "edition", track.ID.ToString()); };
-            mi.Checked = MainForm.MpvEdition == track.ID;
-            menuItem.DropDownItems.Add(mi);
-        }
-    }
-}
-```
 ### Pause when minimize
 ```C#
 // pauses playback when window is minimized and resumes afterwards
