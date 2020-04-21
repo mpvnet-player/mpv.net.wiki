@@ -18,28 +18,6 @@ Script code can be written within a C# [extension](Extensions), that way full co
 
 The C# scripting host is like all extensions not initialized before media files are loaded.
 
-### Draw text on the screen
-```C#
-// Draws text on the screen when the full screen property changes.
-
-using mpvnet;
-
-class Script
-{
-    // constructor for initialization work
-    public Script()
-    {
-        var fs = mp.get_property_string("fullscreen");
-        mp.commandv("show-text", "fullscreen: " + fs);
-        mp.observe_property_bool("fullscreen", FullscreenChange);
-    }
-
-    void FullscreenChange(bool val)
-    {
-        mp.commandv("show-text", "fullscreen: " + val.ToString());
-    }
-}
-```
 ### Update context menu
 ```C#
 // shows how to add track info dynamically to the context menu.
