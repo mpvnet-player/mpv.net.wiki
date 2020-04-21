@@ -18,35 +18,6 @@ Script code can be written within a C# [extension](Extensions), that way full co
 
 The C# scripting host is like all extensions not initialized before media files are loaded.
 
-### Adding a key binding
-```C#
-using System.Reflection;
-
-using mpvnet;
-
-class Script
-{
-    // constructor for initialization work
-    public Script()
-    {
-        string content = "ctrl+a script-message my-message-1 my-argument-1";
-        string sectionName = Assembly.GetExecutingAssembly().GetName().Name;
-        mp.commandv("define-section", sectionName, content, "force");
-        mp.commandv("enable-section", sectionName);
-        mp.ClientMessage += ClientMessage;
-    }
-
-    void ClientMessage(string[] args)
-    {
-        switch (args[0])
-        {
-            case "my-message-1":
-                Msg.Show(args[1]);
-                break;
-        }
-    }
-}
-```
 ### Draw text on the screen
 ```C#
 // Draws text on the screen when the full screen property changes.
