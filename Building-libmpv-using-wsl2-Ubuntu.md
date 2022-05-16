@@ -1,3 +1,13 @@
+Builds:
+
+https://sourceforge.net/projects/mpv-player-windows/files/
+
+https://github.com/shinchiro/mpv-winbuild-cmake/releases
+
+https://github.com/zhongfly/mpv-winbuild/releases
+
+The guide below is for making limited builds,
+for instance, in order to try a pull request.
 
 ```sh
 
@@ -68,13 +78,23 @@ cd ~
 # Clone mpv
 git clone https://github.com/mpv-player/mpv.git
 
+# Checkout particular pull request:
+# git fetch origin pull/123/head:pr/123 && git checkout pr/123
+
 # Change dir to mpv
 cd mpv
 
 # Download waf
 python3 ./bootstrap.py
 
-DEST_OS=win32 TARGET=x86_64-w64-mingw32.static ./waf configure --enable-static-build --enable-libmpv-shared --enable-lua --enable-libbluray
+# For mpv
+DEST_OS=win32 TARGET=x86_64-w64-mingw32.static ./waf configure
+
+# For libmpv
+# DEST_OS=win32 TARGET=x86_64-w64-mingw32.static ./waf configure --enable-static-build --enable-libmpv-shared
+
+# Debug instead of release build
+# CFLAGS="-g2 -O0"
 
 ./waf build
 
