@@ -1,0 +1,82 @@
+
+```sh
+
+# Installing MXE requirements for Debian and derivates,
+# for other distros see here: https://mxe.cc/#requirements
+
+sudo apt install \
+    autoconf \
+    automake \
+    autopoint \
+    bash \
+    bison \
+    bzip2 \
+    flex \
+    g++ \
+    g++-multilib \
+    gettext \
+    git \
+    gperf \
+    intltool \
+    libc6-dev-i386 \
+    libgdk-pixbuf2.0-dev \
+    libltdl-dev \
+    libssl-dev \
+    libtool-bin \
+    libxml-parser-perl \
+    lzip \
+    make \
+    openssl \
+    p7zip-full \
+    patch \
+    perl \
+    python3 \
+    python3-mako \
+    ruby \
+    sed \
+    unzip \
+    wget \
+    xz-utils
+
+# Change dir to home
+cd ~
+
+# Clone MXE
+git clone https://github.com/mxe/mxe.git
+
+# Change dir to mxe dir
+cd mxe
+
+# The JOBS environment variable controls threads to use
+echo "JOBS := 4" >> settings.mk
+
+# The MXE_TARGET environment variable
+echo "MXE_TARGETS := x86_64-w64-mingw32.static" >> settings.mk
+
+# Make basic tools
+make cc
+
+# Build required packages
+make gcc ffmpeg libass jpeg lua luajit
+
+# Add MXE binaries to $PATH
+PATH=~/mxe/usr/bin/:$PATH
+
+# Change dir to home
+cd ~
+
+# Clone mpv
+git clone https://github.com/mpv-player/mpv.git
+
+# Change dir to mpv
+cd mpv
+
+# Download waf
+python3 ./bootstrap.py
+
+DEST_OS=win32 TARGET=x86_64-w64-mingw32.static ./waf configure --enable-static-build --enable-libmpv-shared --enable-lua --enable-libbluray
+
+./waf build
+
+# Compiled files are here: ./build
+```
