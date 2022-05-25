@@ -51,7 +51,7 @@ Find mpv.conf here:
 
 `C:\Users\jd\AppData\Roaming\mpv.net\mpv.conf`
 
-5. Save the VapourSynth Script
+## Save the VapourSynth Script
 
 Location:
 
