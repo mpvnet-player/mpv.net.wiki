@@ -78,11 +78,11 @@ cd ~
 # Clone mpv
 git clone https://github.com/mpv-player/mpv.git
 
-# Checkout particular pull request:
-# git fetch origin pull/123/head:pr/123 && git checkout pr/123
-
 # Change dir to mpv
 cd mpv
+
+# Checkout particular pull request:
+# git fetch origin pull/123/head:pr/123 && git checkout pr/123
 
 # Download waf
 python3 ./bootstrap.py
