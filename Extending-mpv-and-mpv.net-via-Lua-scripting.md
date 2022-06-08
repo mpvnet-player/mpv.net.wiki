@@ -29,7 +29,7 @@ In your debug configuration defined in launch.json you can use 3 profiles:
 2. Debugging mpv.exe when the code is error free, you have to compile a mpv debug build, which is described [here](https://github.com/stax76/mpv.net/wiki/Building-mpv-and-libmpv-using-wsl2-and-Ubuntu) and [here](https://github.com/mpv-player/mpv/blob/master/DOCS/compile-windows.md).
 3. Show mpv and Lua errors via external terminal output from mpv.com.
 
-## VS Code launch.json configuration
+## VS Code `launch.json` configuration
 
 ```
 {
