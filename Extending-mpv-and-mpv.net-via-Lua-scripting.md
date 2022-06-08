@@ -6,6 +6,8 @@ A very large collection of user scripts can be found in the mpv wiki [here](http
 
 On GitHub, mpv scripts are tagged as [mpv-script](https://github.com/topics/mpv-script).
 
+[Lua scripts written by me](https://github.com/stax76/mpv-scripts).
+
 ## Development Guide
 
 In Visual Studio Code install:
