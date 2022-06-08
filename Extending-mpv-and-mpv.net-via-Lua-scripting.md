@@ -69,24 +69,24 @@ In your debug configuration defined in launch.json you can use 3 profiles:
 
 To read resources in dark mode, there is [Dark Reader](https://chrome.google.com/webstore/detail/dark-reader/eimadpbcbfnmbkopoojfekhnkhdbieeh).
 
-https://github.com/LewisJEllis/awesome-lua
-https://www.lua.org/manual/5.1/manual.html
-https://www.lua.org/manual/5.1/index.html#index
-http://lua-users.org/
-https://www.reddit.com/r/lua/
-https://github.com/uhub/awesome-lua
-http://kiki.to/blog/2014/03/30/a-guide-to-authoring-lua-modules/
-https://learnxinyminutes.com/docs/lua/
-https://www.tutorialspoint.com/lua
-https://www.wikiwand.com/en/Lua_(programming_language)
-https://www.newthinktank.com/2015/06/learn-lua-one-video/
-https://stevedonovan.github.io/lua-cookbook/topics/00-intro.md.html#
-https://en.m.wikibooks.org/wiki/Lua_Programming
-https://riptutorial.com/lua
-http://www.w3big.com/lua/default.html
-https://github.com/pohka/Lua-Beginners-Guide
-http://lua-users.org/wiki/LuaStyleGuide
-http://lua-users.org/wiki/TutorialDirectory
-http://notebook.kulchenko.com/programming/lua-good-different-bad-and-ugly-parts
-https://github.com/Olivine-Labs/lua-style-guide
-https://www.lua.org/pil/contents.html
+- https://github.com/LewisJEllis/awesome-lua
+- https://www.lua.org/manual/5.1/manual.html
+- https://www.lua.org/manual/5.1/index.html#index
+- http://lua-users.org/
+- https://www.reddit.com/r/lua/
+- https://github.com/uhub/awesome-lua
+- http://kiki.to/blog/2014/03/30/a-guide-to-authoring-lua-modules/
+- https://learnxinyminutes.com/docs/lua/
+- https://www.tutorialspoint.com/lua
+- https://www.wikiwand.com/en/Lua_(programming_language)
+- https://www.newthinktank.com/2015/06/learn-lua-one-video/
+- https://stevedonovan.github.io/lua-cookbook/topics/00-intro.md.html#
+- https://en.m.wikibooks.org/wiki/Lua_Programming
+- https://riptutorial.com/lua
+- http://www.w3big.com/lua/default.html
+- https://github.com/pohka/Lua-Beginners-Guide
+- http://lua-users.org/wiki/LuaStyleGuide
+- http://lua-users.org/wiki/TutorialDirectory
+- http://notebook.kulchenko.com/programming/lua-good-different-bad-and-ugly-parts
+- https://github.com/Olivine-Labs/lua-style-guide
+- https://www.lua.org/pil/contents.html
