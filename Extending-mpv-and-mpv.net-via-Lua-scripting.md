@@ -21,12 +21,13 @@ install old versions by using the context menu in the extension panel.
 
 The debugger works when the code is error free, if there is a Lua error the
 debugger exits at the error location without giving a trace or hint about the error.
+The debugger allows stepping through your code, watch variables and even table contents.
 
 In your debug configuration defined in launch.json you can use 3 profiles:
 
 1. Pure Lua without mpv using VS Code terminal output and debugging.
 2. Debugging mpv.exe when the code is error free, you have to compile a mpv debug build, which is described [here](https://github.com/stax76/mpv.net/wiki/Building-mpv-and-libmpv-using-wsl2-and-Ubuntu) and [here](https://github.com/mpv-player/mpv/blob/master/DOCS/compile-windows.md).
-3. Debugging mpv via external terminal output from mpv.com in case the code has Lua errors.
+3. Show mpv and Lua errors via external terminal output from mpv.com.
 
 ## VS Code launch.json configuration
 
