@@ -15,20 +15,14 @@ In Visual Studio Code install:
 - [Lua by sumneko](https://marketplace.visualstudio.com/items?itemName=sumneko.lua)
 - [Lua Debug by actboy168](https://marketplace.visualstudio.com/items?itemName=actboy168.lua-debug)
 
-These are fantastic extensions that are actively maintained.
-
-The last tested version of Lua Debug by actboy168 that worked for me is v1.57,
-v1.58 and v1.58.1 did not work, a bug report was submitted. In VS Code you can
-install old versions by using the context menu in the extension panel.
-
 The debugger works when the code is error free, if there is a Lua error the
 debugger exits at the error location without giving a trace or hint about the error.
-The debugger allows stepping through your code, watch variables and even table contents.
+The debugger allows stepping through code, watch variables and table contents.
 
 In your debug configuration defined in launch.json you can use 3 profiles:
 
-1. Pure Lua without mpv using VS Code terminal output and debugging.
-2. Debugging mpv.exe, you have to compile a mpv debug build, which is described [here](https://github.com/stax76/mpv.net/wiki/Building-mpv-and-libmpv-using-wsl2-and-Ubuntu) and [here](https://github.com/mpv-player/mpv/blob/master/DOCS/compile-windows.md).
+1. Lua without mpv using VS Code terminal output and debugging.
+2. Debugging with mpv.exe, you have to compile a mpv debug build, which is described [here](https://github.com/stax76/mpv.net/wiki/Building-mpv-and-libmpv-using-wsl2-and-Ubuntu) and [here](https://github.com/mpv-player/mpv/blob/master/DOCS/compile-windows.md).
 3. Show mpv and Lua errors via external terminal output from mpv.com.
 
 ## VS Code `launch.json` configuration
@@ -41,6 +35,7 @@ In your debug configuration defined in launch.json you can use 3 profiles:
             "name": "lua",
             "program": "${file}",
             "request": "launch",
+            "console": "integratedTerminal",
             "stopOnEntry": false,
             "type": "lua"
         },
@@ -48,6 +43,7 @@ In your debug configuration defined in launch.json you can use 3 profiles:
             "type": "lua",
             "request": "launch",
             "name": "mpv lua",
+            "console": "internalConsole",
             "runtimeExecutable": "D:/Software/Development/MSYS2/mingw64/bin/mpv.exe",
             "runtimeArgs": ["--quiet", "--script=${file}", "D:/Samples/LG New York HDR UHD 4K Demo.mkv"],
             "stopOnEntry": false,
