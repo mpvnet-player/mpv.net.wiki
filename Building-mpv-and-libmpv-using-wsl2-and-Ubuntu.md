@@ -1,10 +1,16 @@
-Builds:
+## Regular Builds
 
 https://sourceforge.net/projects/mpv-player-windows/files/
 
 https://github.com/shinchiro/mpv-winbuild-cmake/releases
 
 https://github.com/zhongfly/mpv-winbuild/releases
+
+## Debug build 2022-07-26
+
+https://www.mediafire.com/file/6x3sba12x7y7dq6/mpv-debug-2022-07-26.7z/file
+
+## Guide
 
 The guide below is for making limited builds,
 for instance, in order to try a pull request.
