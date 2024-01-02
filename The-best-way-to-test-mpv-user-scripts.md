@@ -42,7 +42,7 @@ For mpv.net I've defined separate options as its implementation
 for `--autofit` and `--geometry` isn't 100% mpv compatible.
 
 To test a script or plugin I create a folder, in there I do
-the configuration, at minimum a `scripts' folder with a script
+the configuration, at minimum a `scripts` folder with a script
 or plugin.
 
 The last step is creating a `run.bat` file in the folder
