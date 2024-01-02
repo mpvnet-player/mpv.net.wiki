@@ -9,8 +9,8 @@ This can be achieved using the mpv command line option
 or with the mpv environment variable [MPV_HOME](https://mpv.io/manual/master/#environment-variables-mpv-home).
 In this guide, I use the `--config-dir` option and Windows
 Batch files, .bat files can be executed directly without
-context menu and the startup if very fast, there isn't much
-script code used in this guide, just a few environment
+context menu and the startup time is very fast, there isn't much
+script code used in this guide, just 3 environment
 variables defined and a command line.
 
 Environment variables are used to define global mpv command line
